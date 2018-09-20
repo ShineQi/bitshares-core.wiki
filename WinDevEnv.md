@@ -6,12 +6,14 @@ This is an informal build environment setup instruction, it is not recommended t
 * Microsoft Visual C++ 2015 Update 1, download address can be found at https://gist.github.com/CHEF-KOCH/ebd07873bb4b343613db (the community edition will work, any newer version of visual studio will not work)
 * git for windows (Git-2.18.0-64-bit)
 * cmake (cmake-3.12.1-win64-x64)
+
 Any other version of the software listed above is not used nor tested, but can still be used on your own risk.
 To make things easier, we suggest you keep all the default settings in the install process and add both git and cmake into your PATH. 
  
 #### Download and install libraries ####
 1. boost 1.65.1 https://sourceforge.net/projects/boost/files/boost-binaries/1.65.1/boost_1_65_1-msvc-14.0-64.exe/download
 2. Openssl 1.0.2p  https://slproweb.com/download/Win64OpenSSL-1_0_2p.exe
+
 You do can download the source and compile the two libraries above, it will take more time and return more safety/security.
 Again, we still suggest you to keep all the default settings in the install process. Any changes you made here, you have to make the corresponding changes to cmake command we use later.
 
